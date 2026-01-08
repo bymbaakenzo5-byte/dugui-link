@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{
+  margin:0;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  background:#fce4ec;
+}
+.circle{
+  width:180px;
+  height:180px;
+  border-radius:50%;
+  overflow:hidden;
+  border:6px solid pink;
+}
+.circle img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.popup{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.8);
+}
+.popup img{
+  width:90%;
+  margin:20% auto;
+  display:block;
+  border-radius:12px;
+}
+</style>
+</head>
+<body>
+
+<div class="circle" onclick="openImg()">
+  <img src="zurag.jpg">
+</div>
+
+<div class="popup" id="popup" onclick="closeImg()">
+  <img src="zurag.jpg">
+</div>
+
+<script>
+function openImg(){popup.style.display='block'}
+function closeImg(){popup.style.display='none'}
+</script>
+
+</body>
+</html>
